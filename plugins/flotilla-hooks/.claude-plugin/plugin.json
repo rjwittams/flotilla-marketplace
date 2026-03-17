@@ -1,0 +1,11 @@
+{
+  "name": "flotilla-hooks",
+  "description": "Hooks for relaying CLI agent lifecycle events to the flotilla daemon. Tracks agent status (active, idle, waiting for permission) and enables flotilla to surface agents in its TUI.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Robert Wittams"
+  },
+  "repository": "https://github.com/rjwittams/flotilla-marketplace",
+  "license": "MIT",
+  "keywords": ["flotilla", "hooks", "agent", "lifecycle"]
+}

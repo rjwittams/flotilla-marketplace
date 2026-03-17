@@ -1,0 +1,16 @@
+{
+  "name": "flotilla-marketplace",
+  "owner": {
+    "name": "Robert Wittams"
+  },
+  "metadata": {
+    "description": "Plugins for flotilla — TUI dashboard for managing development workspaces"
+  },
+  "plugins": [
+    {
+      "name": "flotilla-hooks",
+      "source": "./plugins/flotilla-hooks",
+      "description": "Hooks for relaying CLI agent lifecycle events to the flotilla daemon"
+    }
+  ]
+}
